@@ -49,7 +49,8 @@ Brenda Neckvatal's leadership, workplace dynamics, and HR expertise has been fea
 * [Are You Knocking Out Your Team's Obstacles?](https://askbrendahow.medium.com/are-you-knocking-out-your-teams-obstacles-251e1bfffa30)
 
 ### Cointelegraph Magazine
-* [AI & Human Resources Risks](https://cointelegraph.com/magazine/ai-human-resources-risks)
+- [AI & Human Resources Risks](https://cointelegraph.com/magazine/ai-human-resources-risks)
+- 
 ---
 
 ## Repository Architecture & Contents

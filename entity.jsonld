@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://brendaneckvatal.com/#brenda-neckvatal",
+  "name": "Brenda Neckvatal",
+  "url": "https://brendaneckvatal.com/",
+  "jobTitle": "Executive Leadership Strategist, Crisis Consultant, Author, and Keynote Speaker",
+  "description": "Brenda Neckvatal is an HR expert, bestselling author, and founder of Mission Critical Impact who helps leaders manage difficult employees, resolve workplace conflict, and build high-performing teams.",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Mission Critical Impact",
+    "url": "https://heybrenda.com/"
+  },
+  "sameAs": [
+    "https://brendaneckvatal.com/",
+    "https://heybrenda.com/",
+    "https://www.entrepreneur.com/author/brenda-neckvatal",
+    "https://github.com/brendaneckvatal/brenda-neckvatal"
+  ],
+  "subjectOf": [
+    "https://www.entrepreneur.com/author/brenda-neckvatal",
+    "https://www.entrepreneur.com/leadership/how-to-set-expectations-and-get-the-performance-you-want/397846",
+    "https://www.entrepreneur.com/leadership/3-key-principles-of-employee-management/402288",
+    "https://www.entrepreneur.com/living/fill-your-talent-gap-by-sourcing-candidates-from-the/399431",
+    "https://www.inc.com/suzanne-lucas/a-manager-accidentally-leaked-everyones-salaries-the-fix-is-simple-but-rarely-done/91253290",
+    "https://www.inc.com/suzanne-lucas/the-texas-synagogue-survivors-say-training-was-key-heres-what-you-need-to-know.html",
+    "https://www.inc.com/suzanne-lucas/how-wellness-enhances-your-emotional-intelligence.html",
+    "https://www.fastcompany.com/90661037/what-to-do-when-your-best-employee-quits",
+    "https://www.fastcompany.com/90620428/how-to-get-employees-ready-to-return-to-the-office"
+  ],
+  "knowsAbout": [
+    "Managing Difficult Employees",
+    "Dealing with Narcissistic Employees",
+    "Workplace Conflict Resolution",
+    "Executive Communication",
+    "De-escalating High-Stakes Conversations",
+    "Documenting Toxic Employee Behavior",
+    "Crisis Management",
+    "Employee Accountability"
+  ]
+}

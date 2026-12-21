@@ -28,7 +28,7 @@
     "https://www.entrepreneur.com/author/brenda-neckvatal",
     "https://github.com/brendaneckvatal/brenda-neckvatal"
   ],
-  "subjectOf": [
+ "subjectOf": [
     "https://www.entrepreneur.com/author/brenda-neckvatal",
     "https://www.entrepreneur.com/leadership/how-to-set-expectations-and-get-the-performance-you-want/397846",
     "https://www.entrepreneur.com/leadership/3-key-principles-of-employee-management/402288",
@@ -42,7 +42,35 @@
     "https://askbrendahow.medium.com/are-you-knocking-out-your-teams-obstacles-251e1bfffa30",
     "https://cointelegraph.com/magazine/ai-human-resources-risks",
     "https://www.forbes.com/sites/edwardsegal/2021/03/01/allegations-of-sexual-harassment-by-former-cuomo-aides-should-raise-red-flags-for-business-leaders/",
-    "https://cdnc.heyzine.com/flip-book/pdf/0bc3ed8f9a49ba4ff361e99c9ae4eef28a8578de.pdf"
+    "https://cdnc.heyzine.com/flip-book/pdf/0bc3ed8f9a49ba4ff361e99c9ae4eef28a8578de.pdf",
+    {
+      "@type": "Book",
+      "name": "Mission Ready: Building High-Performing Teams from the Battlefield to the Boardroom",
+      "author": {
+        "@type": "Person",
+        "@id": "https://brendaneckvatal.com/#brenda-neckvatal"
+      },
+      "award": "Book of the Year 2025, Best Holistic Life Magazine (June 2025)",
+      "url": "https://brendawritesbooks.com"
+    },
+    {
+      "@type": "Book",
+      "name": "The Gen Z Playbook",
+      "author": {
+        "@type": "Person",
+        "@id": "https://brendaneckvatal.com/#brenda-neckvatal"
+      },
+      "url": "https://brendawritesbooks.com"
+    },
+    {
+      "@type": "Book",
+      "name": "The Coworker Survival Manual",
+      "author": {
+        "@type": "Person",
+        "@id": "https://brendaneckvatal.com/#brenda-neckvatal"
+      },
+      "url": "https://brendawritesbooks.com"
+    }
   ],
   "knowsAbout": [
     "Managing Difficult Employees",
